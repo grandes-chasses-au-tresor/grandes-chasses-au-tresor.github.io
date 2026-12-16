@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://grandes-chasses-au-tresor.github.io/sitemap.xml
+Sitemap: https://tresors-caches.github.io/sitemap.xml
